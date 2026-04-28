@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FinalPA/FinalPA.vcxproj" Id="4d2b9f4a-5683-416c-99bd-595264328dac" />
+</Solution>
